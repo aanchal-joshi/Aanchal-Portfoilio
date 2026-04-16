@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Aanchal A Joshi</title>
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/projects.css" />
+</head>
+
+<body>
+
+  <canvas id="bg-canvas"></canvas>
+  <div id="floating-icons"></div>
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">AJ <em>/ portfolio</em></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="certifications.html">Certs</a></li>
+      <li><a href="achievements.html">Awards</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <main class="page-wrapper">
+    <div class="section">
+
+      <p class="section-label reveal">04 // projects</p>
+      <h1 class="section-title reveal d1">What I've <span class="hl">Built</span></h1>
+      <div class="section-divider reveal d2"></div>
+      <p class="section-sub reveal d2">Side projects and personal builds that solve real problems.</p>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <div class="project-card reveal d1">
+          <div class="project-shimmer"></div>
+
+          <div class="project-header">
+            <span class="project-num">// 01</span>
+            <span class="project-date">Aug '25</span>
+          </div>
+
+          <div>
+            <h2 class="project-name">SmartQueue</h2>
+            <p class="project-tagline">Intelligent Queue Scheduling System</p>
+          </div>
+
+          <div class="project-desc">
+            <ul>
+              <li>Developed a smart queue scheduler using C++, DSA, and JavaScript for real-time updates.</li>
+              <li>Built optimized priority-based logic to cut wait times and improve service flow.</li>
+              <li>Created lightweight APIs to handle tokens, counters, and live queue status. Designed an interactive UI
+                for queue tracking and user updates.</li>
+              <li>Applied efficient data structures and custom heuristics for fast processing.</li>
+            </ul>
+          </div>
+
+          <div class="project-stack">
+            <span class="tag">C++</span>
+            <span class="tag">DSA</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Algorithms</span>
+            <span class="tag">DOM</span>
+          </div>
+
+          <div class="project-footer">
+            <a href="https://github.com/KENZY004/Covid-Test-Scheduler" target="_blank" rel="noopener" class="btn">
+              <span>⎇</span><span>View on GitHub</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card reveal d2">
+          <div class="project-shimmer"></div>
+
+          <div class="project-header">
+            <span class="project-num">// 02</span>
+            <span class="project-date">Oct '24</span>
+          </div>
+
+          <div>
+            <h2 class="project-name">EduLearn</h2>
+            <p class="project-tagline">Learning Management System</p>
+          </div>
+
+          <div class="project-desc">
+            <ul>
+              <li>Crafted a responsive LMS platform using HTML, CSS, and JavaScript. Structured course pages, lesson
+                modules, and student progress.</li>
+              <li>Enabled learners to access courses through embedded YouTube content or downloadable book PDFs.</li>
+              <li>Designed a student progress tracking layout to clearly display course completion and learning status.
+              </li>
+              <li>Implemented responsive design for smooth performance across mobile, tablet, and desktop. Used GitHub
+                for version control and project management.</li>
+            </ul>
+          </div>
+
+          <div class="project-stack">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag purple">Responsive Design</span>
+          </div>
+
+          <div class="project-footer">
+            <a href="https://github.com/aanchal-joshi/LEARNING-SYSTEM-MANAGMENT" target="_blank" rel="noopener"
+              class="btn">
+              <span>⎇</span><span>View on GitHub</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <script src="js/background.js"></script>
+  <script src="js/cursor.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/nav.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skills — Aanchal A Joshi</title>
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/skills.css" />
+</head>
+
+<body>
+
+  <canvas id="bg-canvas"></canvas>
+  <div id="floating-icons"></div>
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">AJ <em>/ portfolio</em></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="certifications.html">Certs</a></li>
+      <li><a href="achievements.html">Awards</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <main class="page-wrapper">
+    <div class="section">
+
+      <p class="section-label reveal">03 // skills</p>
+      <h1 class="section-title reveal d1">Tech <span class="hl">Stack</span></h1>
+      <div class="section-divider reveal d2"></div>
+      <p class="section-sub reveal d2">Tools and technologies I work with to bring ideas to life.</p>
+
+      <!-- Tech Skills Grid -->
+      <div class="skills-grid">
+
+        <!-- Languages -->
+        <div class="skill-card reveal d1" data-pct="85">
+          <span class="skill-icon">⬡</span>
+          <div class="skill-arc">
+            <svg viewBox="0 0 80 80">
+              <circle class="arc-bg" cx="40" cy="40" r="34" />
+              <circle class="arc-fill" cx="40" cy="40" r="34" />
+            </svg>
+            <div class="arc-num">0%</div>
+          </div>
+          <div class="skill-name">C++</div>
+        </div>
+
+        <div class="skill-card reveal d2" data-pct="80">
+          <span class="skill-icon">☕</span>
+          <div class="skill-arc">
+            <svg viewBox="0 0 80 80">
+              <circle class="arc-bg" cx="40" cy="40" r="34" />
+              <circle class="arc-fill" cx="40" cy="40" r="34" />
+            </svg>
+            <div class="arc-num">0%</div>
+          </div>
+          <div class="skill-name">Java</div>
+        </div>
+
+        <div class="skill-card reveal d3" data-pct="75">
+          <span class="skill-icon">🐍</span>
+          <div class="skill-arc">
+            <svg viewBox="0 0 80 80">
+              <circle class="arc-bg" cx="40" cy="40" r="34" />
+              <circle class="arc-fill" cx="40" cy="40" r="34" />
+            </svg>
+            <div class="arc-num">0%</div>
+          </div>
+          <div class="skill-name">Python</div>
+        </div>
+
+        <div class="skill-card reveal d4" data-pct="78">
+          <span class="skill-icon">⚡</span>
+          <div class="skill-arc">
+            <svg viewBox="0 0 80 80">
+              <circle class="arc-bg" cx="40" cy="40" r="34" />
+              <circle class="arc-fill" cx="40" cy="40" r="34" />
+            </svg>
+            <div class="arc-num">0%</div>
+          </div>
+          <div class="skill-name">JavaScript</div>
+        </div>
+
+        <div class="skill-card reveal d5" data-pct="72">
+          <span class="skill-icon">©️</span>
+          <div class="skill-arc">
+            <svg viewBox="0 0 80 80">
+              <circle class="arc-bg" cx="40" cy="40" r="34" />
+              <circle class="arc-fill" cx="40" cy="40" r="34" />
+            </svg>
+            <div class="arc-num">0%</div>
+          </div>
+          <div class="skill-name">C</div>
+        </div>
+
+        <!-- Frameworks / Tools -->
+        <div class="skill-card purple-accent reveal d1" data-pct="88">
+          <span class="skill-icon">‹›</span>
+          <div class="skill-arc">
+            <svg viewBox="0 0 80 80">
+              <circle class="arc-bg" cx="40" cy="40" r="34" />
+              <circle class="arc-fill" cx="40" cy="40" r="34" />
+            </svg>
+            <div class="arc-num">0%</div>
+          </div>
+          <div class="skill-name">HTML &amp; CSS</div>
+        </div>
+
+        <div class="skill-card purple-accent reveal d2" data-pct="80">
+          <span class="skill-icon">🧩</span>
+          <div class="skill-arc">
+            <svg viewBox="0 0 80 80">
+              <circle class="arc-bg" cx="40" cy="40" r="34" />
+              <circle class="arc-fill" cx="40" cy="40" r="34" />
+            </svg>
+            <div class="arc-num">0%</div>
+          </div>
+          <div class="skill-name">DSA</div>
+        </div>
+
+        <div class="skill-card reveal d3" data-pct="70">
+          <span class="skill-icon">🗄</span>
+          <div class="skill-arc">
+            <svg viewBox="0 0 80 80">
+              <circle class="arc-bg" cx="40" cy="40" r="34" />
+              <circle class="arc-fill" cx="40" cy="40" r="34" />
+            </svg>
+            <div class="arc-num">0%</div>
+          </div>
+          <div class="skill-name">MySQL</div>
+        </div>
+
+        <div class="skill-card reveal d4" data-pct="65">
+          <span class="skill-icon">🍃</span>
+          <div class="skill-arc">
+            <svg viewBox="0 0 80 80">
+              <circle class="arc-bg" cx="40" cy="40" r="34" />
+              <circle class="arc-fill" cx="40" cy="40" r="34" />
+            </svg>
+            <div class="arc-num">0%</div>
+          </div>
+          <div class="skill-name">Mongo DB</div>
+        </div>
+
+        <div class="skill-card purple-accent reveal d5" data-pct="68">
+          <span class="skill-icon">📊</span>
+          <div class="skill-arc">
+            <svg viewBox="0 0 80 80">
+              <circle class="arc-bg" cx="40" cy="40" r="34" />
+              <circle class="arc-fill" cx="40" cy="40" r="34" />
+            </svg>
+            <div class="arc-num">0%</div>
+          </div>
+          <div class="skill-name">Power BI</div>
+        </div>
+
+        <div class="skill-card purple-accent reveal d6" data-pct="65">
+          <span class="skill-icon">📈</span>
+          <div class="skill-arc">
+            <svg viewBox="0 0 80 80">
+              <circle class="arc-bg" cx="40" cy="40" r="34" />
+              <circle class="arc-fill" cx="40" cy="40" r="34" />
+            </svg>
+            <div class="arc-num">0%</div>
+          </div>
+          <div class="skill-name">Tableau</div>
+        </div>
+
+        <div class="skill-card reveal d1" data-pct="82">
+          <span class="skill-icon">⎇</span>
+          <div class="skill-arc">
+            <svg viewBox="0 0 80 80">
+              <circle class="arc-bg" cx="40" cy="40" r="34" />
+              <circle class="arc-fill" cx="40" cy="40" r="34" />
+            </svg>
+            <div class="arc-num">0%</div>
+          </div>
+          <div class="skill-name">Git/GitHub</div>
+        </div>
+
+        <div class="skill-card reveal d2" data-pct="70">
+          <span class="skill-icon">🚀</span>
+          <div class="skill-arc">
+            <svg viewBox="0 0 80 80">
+              <circle class="arc-bg" cx="40" cy="40" r="34" />
+              <circle class="arc-fill" cx="40" cy="40" r="34" />
+            </svg>
+            <div class="arc-num">0%</div>
+          </div>
+          <div class="skill-name">Postman</div>
+        </div>
+
+        <div class="skill-card reveal d3" data-pct="90">
+          <span class="skill-icon">💻</span>
+          <div class="skill-arc">
+            <svg viewBox="0 0 80 80">
+              <circle class="arc-bg" cx="40" cy="40" r="34" />
+              <circle class="arc-fill" cx="40" cy="40" r="34" />
+            </svg>
+            <div class="arc-num">0%</div>
+          </div>
+          <div class="skill-name">VS Code</div>
+        </div>
+
+      </div>
+
+      <!-- Soft Skills -->
+      <div class="soft-skills-wrap reveal">
+        <p class="soft-title">// Soft Skills</p>
+        <div class="soft-pills">
+          <div class="soft-pill"><span class="pill-icon">👑</span> Leadership</div>
+          <div class="soft-pill"><span class="pill-icon">🔍</span> Problem Solving</div>
+          <div class="soft-pill"><span class="pill-icon">⚡</span> Quick Learner</div>
+          <div class="soft-pill"><span class="pill-icon">🔄</span> Adaptability</div>
+          <div class="soft-pill"><span class="pill-icon">📋</span> Project Management</div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="js/background.js"></script>
+  <script src="js/cursor.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/nav.js"></script>
+</body>
+
+</html>

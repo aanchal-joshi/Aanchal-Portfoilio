@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Aanchal A Joshi</title>
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+
+<body>
+
+  <canvas id="bg-canvas"></canvas>
+  <div id="floating-icons"></div>
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">AJ <em>/ portfolio</em></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="certifications.html">Certs</a></li>
+      <li><a href="achievements.html">Awards</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <main class="page-wrapper">
+    <div class="section">
+
+      <p class="section-label reveal">10 // contact</p>
+      <h1 class="section-title reveal d1">Get In <span class="hl">Touch</span></h1>
+      <div class="section-divider reveal d2"></div>
+      <p class="section-sub reveal d2">Have an opportunity, project, or just want to say hello? My inbox is always open.
+      </p>
+
+      <div class="contact-grid">
+
+        <!-- Info Panel -->
+        <div class="contact-info">
+
+          <div class="contact-item reveal d1">
+            <div class="contact-icon">✉</div>
+            <div>
+              <p class="contact-label">Email</p>
+              <p class="contact-value">
+                <a href="mailto:aanchaljoshi1603@gmail.com">aanchaljoshi1603@gmail.com</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-item reveal d2">
+            <div class="contact-icon">📞</div>
+            <div>
+              <p class="contact-label">Mobile</p>
+              <p class="contact-value">
+                <a href="tel:+918273143882">+91 8273143882</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-item reveal d3">
+            <div class="contact-icon">⎇</div>
+            <div>
+              <p class="contact-label">GitHub</p>
+              <p class="contact-value">
+                <a href="https://github.com/aanchal-joshi" target="_blank" rel="noopener">github.com/aanchal-joshi</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-item reveal d4">
+            <div class="contact-icon">⬡</div>
+            <div>
+              <p class="contact-label">LinkedIn</p>
+              <p class="contact-value">
+                <a href="https://linkedin.com/in/aanchaljh" target="_blank" rel="noopener">linkedin.com/in/aanchaljh</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-item reveal d5">
+            <div class="contact-icon">📍</div>
+            <div>
+              <p class="contact-label">Location</p>
+              <p class="contact-value">Phagwara, Punjab, India</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Terminal Form -->
+        <div class="contact-form reveal d2">
+          <div class="form-terminal-bar">
+            <div class="terminal-dot td-red"></div>
+            <div class="terminal-dot td-yellow"></div>
+            <div class="terminal-dot td-green"></div>
+            <span class="form-terminal-title">aanchal@portfolio:~/contact$</span>
+          </div>
+
+          <div class="form-body">
+            <div class="form-group">
+              <label class="form-label" for="f-name">name</label>
+              <input id="f-name" class="form-input" type="text" placeholder="Your name..." autocomplete="off" />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="f-email">email</label>
+              <input id="f-email" class="form-input" type="email" placeholder="your@email.com" autocomplete="off" />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="f-subject">subject</label>
+              <input id="f-subject" class="form-input" type="text" placeholder="What's this about?"
+                autocomplete="off" />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="f-msg">message</label>
+              <textarea id="f-msg" class="form-textarea" placeholder="Write your message here..."></textarea>
+            </div>
+
+            <button class="form-submit" id="form-submit" type="button">
+              <span id="submit-label">▶ &nbsp;send_message.sh</span>
+            </button>
+
+            <div class="form-success" id="form-success">
+              <span style="color:var(--accent2)">$</span> Initialising connection...<br />
+              <span style="color:var(--accent2)">$</span> Packet delivered successfully ✓<br />
+              <span style="color:var(--text-dim)">→ Message sent. I'll respond within 24 hours.</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <script src="js/background.js"></script>
+  <script src="js/cursor.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/nav.js"></script>
+  <script>
+    // Simple form handler with typewriter success message
+    document.getElementById('form-submit').addEventListener('click', function () {
+      const name = document.getElementById('f-name').value.trim();
+      const email = document.getElementById('f-email').value.trim();
+      const message = document.getElementById('f-msg').value.trim();
+
+      if (!name || !email || !message) {
+        this.style.borderColor = '#ff5f57';
+        document.getElementById('submit-label').textContent = '⚠ Fill required fields first';
+        setTimeout(() => {
+          this.style.borderColor = '';
+          document.getElementById('submit-label').textContent = '▶  send_message.sh';
+        }, 2000);
+        return;
+      }
+
+      document.getElementById('submit-label').textContent = '⏳  Sending...';
+      this.disabled = true;
+
+      setTimeout(() => {
+        document.getElementById('form-success').classList.add('show');
+        document.getElementById('submit-label').textContent = '✓  Sent!';
+        this.style.borderColor = '#28ca41';
+        this.style.color = '#28ca41';
+      }, 1200);
+    });
+  </script>
+</body>
+
+</html>
